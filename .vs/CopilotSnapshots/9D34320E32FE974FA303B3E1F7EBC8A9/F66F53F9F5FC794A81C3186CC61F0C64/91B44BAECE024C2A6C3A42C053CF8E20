@@ -1,0 +1,11 @@
+﻿using AdventureWorkApi.Models.Oltp;
+
+namespace AdventureWorkApi.Repositories.Interfaces;
+
+public interface IOrderRepository
+{
+    Task<IEnumerable<SalesOrderHeader>> GetAllAsync();
+    Task<IEnumerable<SalesOrderHeader>> GetByCustomerPersonIdAsync(int personId);
+    Task<SalesOrderHeader?> GetByIdAsync(int id);
+    Task<SalesOrderHeader> CreateAsync(SalesOrderHeader order);
+}

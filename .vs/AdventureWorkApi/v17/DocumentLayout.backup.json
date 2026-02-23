@@ -1,0 +1,653 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\USER\\Desktop\\MassiveProject\\AdventureWorkApi\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{D8131891-6773-4E3A-90A5-7C44226BEC4A}|AdventureWorkApi\\AdventureWorkApi.csproj|c:\\users\\user\\desktop\\massiveproject\\adventureworkapi\\adventureworkapi\\repositories\\implementations\\orderrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D8131891-6773-4E3A-90A5-7C44226BEC4A}|AdventureWorkApi\\AdventureWorkApi.csproj|solutionrelative:adventureworkapi\\repositories\\implementations\\orderrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D8131891-6773-4E3A-90A5-7C44226BEC4A}|AdventureWorkApi\\AdventureWorkApi.csproj|c:\\users\\user\\desktop\\massiveproject\\adventureworkapi\\adventureworkapi\\repositories\\implementations\\productrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D8131891-6773-4E3A-90A5-7C44226BEC4A}|AdventureWorkApi\\AdventureWorkApi.csproj|solutionrelative:adventureworkapi\\repositories\\implementations\\productrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D8131891-6773-4E3A-90A5-7C44226BEC4A}|AdventureWorkApi\\AdventureWorkApi.csproj|c:\\users\\user\\desktop\\massiveproject\\adventureworkapi\\adventureworkapi\\repositories\\interfaces\\iproductrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D8131891-6773-4E3A-90A5-7C44226BEC4A}|AdventureWorkApi\\AdventureWorkApi.csproj|solutionrelative:adventureworkapi\\repositories\\interfaces\\iproductrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D8131891-6773-4E3A-90A5-7C44226BEC4A}|AdventureWorkApi\\AdventureWorkApi.csproj|c:\\users\\user\\desktop\\massiveproject\\adventureworkapi\\adventureworkapi\\repositories\\interfaces\\icategoryrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D8131891-6773-4E3A-90A5-7C44226BEC4A}|AdventureWorkApi\\AdventureWorkApi.csproj|solutionrelative:adventureworkapi\\repositories\\interfaces\\icategoryrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D8131891-6773-4E3A-90A5-7C44226BEC4A}|AdventureWorkApi\\AdventureWorkApi.csproj|c:\\users\\user\\desktop\\massiveproject\\adventureworkapi\\adventureworkapi\\controllers\\productscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D8131891-6773-4E3A-90A5-7C44226BEC4A}|AdventureWorkApi\\AdventureWorkApi.csproj|solutionrelative:adventureworkapi\\controllers\\productscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D8131891-6773-4E3A-90A5-7C44226BEC4A}|AdventureWorkApi\\AdventureWorkApi.csproj|c:\\users\\user\\desktop\\massiveproject\\adventureworkapi\\adventureworkapi\\controllers\\customerscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D8131891-6773-4E3A-90A5-7C44226BEC4A}|AdventureWorkApi\\AdventureWorkApi.csproj|solutionrelative:adventureworkapi\\controllers\\customerscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D8131891-6773-4E3A-90A5-7C44226BEC4A}|AdventureWorkApi\\AdventureWorkApi.csproj|c:\\users\\user\\desktop\\massiveproject\\adventureworkapi\\adventureworkapi\\controllers\\categoriescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D8131891-6773-4E3A-90A5-7C44226BEC4A}|AdventureWorkApi\\AdventureWorkApi.csproj|solutionrelative:adventureworkapi\\controllers\\categoriescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D8131891-6773-4E3A-90A5-7C44226BEC4A}|AdventureWorkApi\\AdventureWorkApi.csproj|c:\\users\\user\\desktop\\massiveproject\\adventureworkapi\\adventureworkapi\\repositories\\implementations\\customerrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D8131891-6773-4E3A-90A5-7C44226BEC4A}|AdventureWorkApi\\AdventureWorkApi.csproj|solutionrelative:adventureworkapi\\repositories\\implementations\\customerrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D8131891-6773-4E3A-90A5-7C44226BEC4A}|AdventureWorkApi\\AdventureWorkApi.csproj|c:\\users\\user\\desktop\\massiveproject\\adventureworkapi\\adventureworkapi\\services\\authservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D8131891-6773-4E3A-90A5-7C44226BEC4A}|AdventureWorkApi\\AdventureWorkApi.csproj|solutionrelative:adventureworkapi\\services\\authservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D8131891-6773-4E3A-90A5-7C44226BEC4A}|AdventureWorkApi\\AdventureWorkApi.csproj|c:\\users\\user\\desktop\\massiveproject\\adventureworkapi\\adventureworkapi\\dtos\\auth\\registerdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D8131891-6773-4E3A-90A5-7C44226BEC4A}|AdventureWorkApi\\AdventureWorkApi.csproj|solutionrelative:adventureworkapi\\dtos\\auth\\registerdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D8131891-6773-4E3A-90A5-7C44226BEC4A}|AdventureWorkApi\\AdventureWorkApi.csproj|c:\\users\\user\\desktop\\massiveproject\\adventureworkapi\\adventureworkapi\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D8131891-6773-4E3A-90A5-7C44226BEC4A}|AdventureWorkApi\\AdventureWorkApi.csproj|solutionrelative:adventureworkapi\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D8131891-6773-4E3A-90A5-7C44226BEC4A}|AdventureWorkApi\\AdventureWorkApi.csproj|c:\\users\\user\\desktop\\massiveproject\\adventureworkapi\\adventureworkapi\\data\\dwdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D8131891-6773-4E3A-90A5-7C44226BEC4A}|AdventureWorkApi\\AdventureWorkApi.csproj|solutionrelative:adventureworkapi\\data\\dwdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D8131891-6773-4E3A-90A5-7C44226BEC4A}|AdventureWorkApi\\AdventureWorkApi.csproj|c:\\users\\user\\desktop\\massiveproject\\adventureworkapi\\adventureworkapi\\data\\oltpdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D8131891-6773-4E3A-90A5-7C44226BEC4A}|AdventureWorkApi\\AdventureWorkApi.csproj|solutionrelative:adventureworkapi\\data\\oltpdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D8131891-6773-4E3A-90A5-7C44226BEC4A}|AdventureWorkApi\\AdventureWorkApi.csproj|c:\\users\\user\\desktop\\massiveproject\\adventureworkapi\\adventureworkapi\\controllers\\orderscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D8131891-6773-4E3A-90A5-7C44226BEC4A}|AdventureWorkApi\\AdventureWorkApi.csproj|solutionrelative:adventureworkapi\\controllers\\orderscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D8131891-6773-4E3A-90A5-7C44226BEC4A}|AdventureWorkApi\\AdventureWorkApi.csproj|c:\\users\\user\\desktop\\massiveproject\\adventureworkapi\\adventureworkapi\\controllers\\weatherforecastcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D8131891-6773-4E3A-90A5-7C44226BEC4A}|AdventureWorkApi\\AdventureWorkApi.csproj|solutionrelative:adventureworkapi\\controllers\\weatherforecastcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D8131891-6773-4E3A-90A5-7C44226BEC4A}|AdventureWorkApi\\AdventureWorkApi.csproj|c:\\users\\user\\desktop\\massiveproject\\adventureworkapi\\adventureworkapi\\repositories\\implementations\\authrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D8131891-6773-4E3A-90A5-7C44226BEC4A}|AdventureWorkApi\\AdventureWorkApi.csproj|solutionrelative:adventureworkapi\\repositories\\implementations\\authrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D8131891-6773-4E3A-90A5-7C44226BEC4A}|AdventureWorkApi\\AdventureWorkApi.csproj|c:\\users\\user\\desktop\\massiveproject\\adventureworkapi\\adventureworkapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D8131891-6773-4E3A-90A5-7C44226BEC4A}|AdventureWorkApi\\AdventureWorkApi.csproj|solutionrelative:adventureworkapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D8131891-6773-4E3A-90A5-7C44226BEC4A}|AdventureWorkApi\\AdventureWorkApi.csproj|c:\\users\\user\\desktop\\massiveproject\\adventureworkapi\\adventureworkapi\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{D8131891-6773-4E3A-90A5-7C44226BEC4A}|AdventureWorkApi\\AdventureWorkApi.csproj|solutionrelative:adventureworkapi\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D8131891-6773-4E3A-90A5-7C44226BEC4A}|AdventureWorkApi\\AdventureWorkApi.csproj|c:\\users\\user\\desktop\\massiveproject\\adventureworkapi\\adventureworkapi\\dtos\\auth\\logindto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D8131891-6773-4E3A-90A5-7C44226BEC4A}|AdventureWorkApi\\AdventureWorkApi.csproj|solutionrelative:adventureworkapi\\dtos\\auth\\logindto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D8131891-6773-4E3A-90A5-7C44226BEC4A}|AdventureWorkApi\\AdventureWorkApi.csproj|c:\\users\\user\\desktop\\massiveproject\\adventureworkapi\\adventureworkapi\\dtos\\auth\\authresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D8131891-6773-4E3A-90A5-7C44226BEC4A}|AdventureWorkApi\\AdventureWorkApi.csproj|solutionrelative:adventureworkapi\\dtos\\auth\\authresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D8131891-6773-4E3A-90A5-7C44226BEC4A}|AdventureWorkApi\\AdventureWorkApi.csproj|c:\\users\\user\\desktop\\massiveproject\\adventureworkapi\\adventureworkapi\\dtos\\products\\productdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D8131891-6773-4E3A-90A5-7C44226BEC4A}|AdventureWorkApi\\AdventureWorkApi.csproj|solutionrelative:adventureworkapi\\dtos\\products\\productdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D8131891-6773-4E3A-90A5-7C44226BEC4A}|AdventureWorkApi\\AdventureWorkApi.csproj|c:\\users\\user\\desktop\\massiveproject\\adventureworkapi\\adventureworkapi\\dtos\\products\\productcreatedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D8131891-6773-4E3A-90A5-7C44226BEC4A}|AdventureWorkApi\\AdventureWorkApi.csproj|solutionrelative:adventureworkapi\\dtos\\products\\productcreatedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D8131891-6773-4E3A-90A5-7C44226BEC4A}|AdventureWorkApi\\AdventureWorkApi.csproj|c:\\users\\user\\desktop\\massiveproject\\adventureworkapi\\adventureworkapi\\dtos\\products\\productupdatedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D8131891-6773-4E3A-90A5-7C44226BEC4A}|AdventureWorkApi\\AdventureWorkApi.csproj|solutionrelative:adventureworkapi\\dtos\\products\\productupdatedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D8131891-6773-4E3A-90A5-7C44226BEC4A}|AdventureWorkApi\\AdventureWorkApi.csproj|c:\\users\\user\\desktop\\massiveproject\\adventureworkapi\\adventureworkapi\\dtos\\categories\\categorydto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D8131891-6773-4E3A-90A5-7C44226BEC4A}|AdventureWorkApi\\AdventureWorkApi.csproj|solutionrelative:adventureworkapi\\dtos\\categories\\categorydto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D8131891-6773-4E3A-90A5-7C44226BEC4A}|AdventureWorkApi\\AdventureWorkApi.csproj|c:\\users\\user\\desktop\\massiveproject\\adventureworkapi\\adventureworkapi\\dtos\\categories\\categorycreatedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D8131891-6773-4E3A-90A5-7C44226BEC4A}|AdventureWorkApi\\AdventureWorkApi.csproj|solutionrelative:adventureworkapi\\dtos\\categories\\categorycreatedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D8131891-6773-4E3A-90A5-7C44226BEC4A}|AdventureWorkApi\\AdventureWorkApi.csproj|c:\\users\\user\\desktop\\massiveproject\\adventureworkapi\\adventureworkapi\\dtos\\orders\\orderdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D8131891-6773-4E3A-90A5-7C44226BEC4A}|AdventureWorkApi\\AdventureWorkApi.csproj|solutionrelative:adventureworkapi\\dtos\\orders\\orderdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D8131891-6773-4E3A-90A5-7C44226BEC4A}|AdventureWorkApi\\AdventureWorkApi.csproj|c:\\users\\user\\desktop\\massiveproject\\adventureworkapi\\adventureworkapi\\dtos\\orders\\ordercreatedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D8131891-6773-4E3A-90A5-7C44226BEC4A}|AdventureWorkApi\\AdventureWorkApi.csproj|solutionrelative:adventureworkapi\\dtos\\orders\\ordercreatedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D8131891-6773-4E3A-90A5-7C44226BEC4A}|AdventureWorkApi\\AdventureWorkApi.csproj|c:\\users\\user\\desktop\\massiveproject\\adventureworkapi\\adventureworkapi\\dtos\\customers\\customerdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D8131891-6773-4E3A-90A5-7C44226BEC4A}|AdventureWorkApi\\AdventureWorkApi.csproj|solutionrelative:adventureworkapi\\dtos\\customers\\customerdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D8131891-6773-4E3A-90A5-7C44226BEC4A}|AdventureWorkApi\\AdventureWorkApi.csproj|c:\\users\\user\\desktop\\massiveproject\\adventureworkapi\\adventureworkapi\\dtos\\analytics\\analyticsdtos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D8131891-6773-4E3A-90A5-7C44226BEC4A}|AdventureWorkApi\\AdventureWorkApi.csproj|solutionrelative:adventureworkapi\\dtos\\analytics\\analyticsdtos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D8131891-6773-4E3A-90A5-7C44226BEC4A}|AdventureWorkApi\\AdventureWorkApi.csproj|c:\\users\\user\\desktop\\massiveproject\\adventureworkapi\\adventureworkapi\\repositories\\interfaces\\iauthrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D8131891-6773-4E3A-90A5-7C44226BEC4A}|AdventureWorkApi\\AdventureWorkApi.csproj|solutionrelative:adventureworkapi\\repositories\\interfaces\\iauthrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D8131891-6773-4E3A-90A5-7C44226BEC4A}|AdventureWorkApi\\AdventureWorkApi.csproj|c:\\users\\user\\desktop\\massiveproject\\adventureworkapi\\adventureworkapi\\repositories\\interfaces\\iorderrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D8131891-6773-4E3A-90A5-7C44226BEC4A}|AdventureWorkApi\\AdventureWorkApi.csproj|solutionrelative:adventureworkapi\\repositories\\interfaces\\iorderrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D8131891-6773-4E3A-90A5-7C44226BEC4A}|AdventureWorkApi\\AdventureWorkApi.csproj|c:\\users\\user\\desktop\\massiveproject\\adventureworkapi\\adventureworkapi\\repositories\\interfaces\\icustomerrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D8131891-6773-4E3A-90A5-7C44226BEC4A}|AdventureWorkApi\\AdventureWorkApi.csproj|solutionrelative:adventureworkapi\\repositories\\interfaces\\icustomerrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D8131891-6773-4E3A-90A5-7C44226BEC4A}|AdventureWorkApi\\AdventureWorkApi.csproj|c:\\users\\user\\desktop\\massiveproject\\adventureworkapi\\adventureworkapi\\repositories\\interfaces\\ianalyticsrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D8131891-6773-4E3A-90A5-7C44226BEC4A}|AdventureWorkApi\\AdventureWorkApi.csproj|solutionrelative:adventureworkapi\\repositories\\interfaces\\ianalyticsrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D8131891-6773-4E3A-90A5-7C44226BEC4A}|AdventureWorkApi\\AdventureWorkApi.csproj|c:\\users\\user\\desktop\\massiveproject\\adventureworkapi\\adventureworkapi\\repositories\\interfaces\\iunitofwork.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D8131891-6773-4E3A-90A5-7C44226BEC4A}|AdventureWorkApi\\AdventureWorkApi.csproj|solutionrelative:adventureworkapi\\repositories\\interfaces\\iunitofwork.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D8131891-6773-4E3A-90A5-7C44226BEC4A}|AdventureWorkApi\\AdventureWorkApi.csproj|c:\\users\\user\\desktop\\massiveproject\\adventureworkapi\\adventureworkapi\\repositories\\implementations\\categoryrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D8131891-6773-4E3A-90A5-7C44226BEC4A}|AdventureWorkApi\\AdventureWorkApi.csproj|solutionrelative:adventureworkapi\\repositories\\implementations\\categoryrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D8131891-6773-4E3A-90A5-7C44226BEC4A}|AdventureWorkApi\\AdventureWorkApi.csproj|c:\\users\\user\\desktop\\massiveproject\\adventureworkapi\\adventureworkapi\\repositories\\implementations\\analyticsrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D8131891-6773-4E3A-90A5-7C44226BEC4A}|AdventureWorkApi\\AdventureWorkApi.csproj|solutionrelative:adventureworkapi\\repositories\\implementations\\analyticsrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D8131891-6773-4E3A-90A5-7C44226BEC4A}|AdventureWorkApi\\AdventureWorkApi.csproj|c:\\users\\user\\desktop\\massiveproject\\adventureworkapi\\adventureworkapi\\repositories\\implementations\\unitofwork.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D8131891-6773-4E3A-90A5-7C44226BEC4A}|AdventureWorkApi\\AdventureWorkApi.csproj|solutionrelative:adventureworkapi\\repositories\\implementations\\unitofwork.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D8131891-6773-4E3A-90A5-7C44226BEC4A}|AdventureWorkApi\\AdventureWorkApi.csproj|c:\\users\\user\\desktop\\massiveproject\\adventureworkapi\\adventureworkapi\\controllers\\analyticscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D8131891-6773-4E3A-90A5-7C44226BEC4A}|AdventureWorkApi\\AdventureWorkApi.csproj|solutionrelative:adventureworkapi\\controllers\\analyticscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D8131891-6773-4E3A-90A5-7C44226BEC4A}|AdventureWorkApi\\AdventureWorkApi.csproj|c:\\users\\user\\desktop\\massiveproject\\adventureworkapi\\adventureworkapi\\dtos\\pagedresult.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D8131891-6773-4E3A-90A5-7C44226BEC4A}|AdventureWorkApi\\AdventureWorkApi.csproj|solutionrelative:adventureworkapi\\dtos\\pagedresult.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "IProductRepository.cs",
+              "DocumentMoniker": "C:\\Users\\USER\\Desktop\\MassiveProject\\AdventureWorkApi\\AdventureWorkApi\\Repositories\\Interfaces\\IProductRepository.cs",
+              "RelativeDocumentMoniker": "AdventureWorkApi\\Repositories\\Interfaces\\IProductRepository.cs",
+              "ToolTip": "C:\\Users\\USER\\Desktop\\MassiveProject\\AdventureWorkApi\\AdventureWorkApi\\Repositories\\Interfaces\\IProductRepository.cs",
+              "RelativeToolTip": "AdventureWorkApi\\Repositories\\Interfaces\\IProductRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-21T15:44:12.066Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ICategoryRepository.cs",
+              "DocumentMoniker": "C:\\Users\\USER\\Desktop\\MassiveProject\\AdventureWorkApi\\AdventureWorkApi\\Repositories\\Interfaces\\ICategoryRepository.cs",
+              "RelativeDocumentMoniker": "AdventureWorkApi\\Repositories\\Interfaces\\ICategoryRepository.cs",
+              "ToolTip": "C:\\Users\\USER\\Desktop\\MassiveProject\\AdventureWorkApi\\AdventureWorkApi\\Repositories\\Interfaces\\ICategoryRepository.cs",
+              "RelativeToolTip": "AdventureWorkApi\\Repositories\\Interfaces\\ICategoryRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-21T15:44:20.551Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ProductRepository.cs",
+              "DocumentMoniker": "C:\\Users\\USER\\Desktop\\MassiveProject\\AdventureWorkApi\\AdventureWorkApi\\Repositories\\Implementations\\ProductRepository.cs",
+              "RelativeDocumentMoniker": "AdventureWorkApi\\Repositories\\Implementations\\ProductRepository.cs",
+              "ToolTip": "C:\\Users\\USER\\Desktop\\MassiveProject\\AdventureWorkApi\\AdventureWorkApi\\Repositories\\Implementations\\ProductRepository.cs",
+              "RelativeToolTip": "AdventureWorkApi\\Repositories\\Implementations\\ProductRepository.cs",
+              "ViewState": "AgIAAFQAAAAAAAAAAAAqwGwAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-21T15:45:11.651Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "CategoriesController.cs",
+              "DocumentMoniker": "C:\\Users\\USER\\Desktop\\MassiveProject\\AdventureWorkApi\\AdventureWorkApi\\Controllers\\CategoriesController.cs",
+              "RelativeDocumentMoniker": "AdventureWorkApi\\Controllers\\CategoriesController.cs",
+              "ToolTip": "C:\\Users\\USER\\Desktop\\MassiveProject\\AdventureWorkApi\\AdventureWorkApi\\Controllers\\CategoriesController.cs",
+              "RelativeToolTip": "AdventureWorkApi\\Controllers\\CategoriesController.cs",
+              "ViewState": "AgIAAKwAAAAAAAAAAAAYwMoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-21T15:51:35.586Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "OrderRepository.cs",
+              "DocumentMoniker": "C:\\Users\\USER\\Desktop\\MassiveProject\\AdventureWorkApi\\AdventureWorkApi\\Repositories\\Implementations\\OrderRepository.cs",
+              "RelativeDocumentMoniker": "AdventureWorkApi\\Repositories\\Implementations\\OrderRepository.cs",
+              "ToolTip": "C:\\Users\\USER\\Desktop\\MassiveProject\\AdventureWorkApi\\AdventureWorkApi\\Repositories\\Implementations\\OrderRepository.cs",
+              "RelativeToolTip": "AdventureWorkApi\\Repositories\\Implementations\\OrderRepository.cs",
+              "ViewState": "AgIAAC8AAAAAAAAAAAAWwDgAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-21T15:50:04.841Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "CustomersController.cs",
+              "DocumentMoniker": "C:\\Users\\USER\\Desktop\\MassiveProject\\AdventureWorkApi\\AdventureWorkApi\\Controllers\\CustomersController.cs",
+              "RelativeDocumentMoniker": "AdventureWorkApi\\Controllers\\CustomersController.cs",
+              "ToolTip": "C:\\Users\\USER\\Desktop\\MassiveProject\\AdventureWorkApi\\AdventureWorkApi\\Controllers\\CustomersController.cs",
+              "RelativeToolTip": "AdventureWorkApi\\Controllers\\CustomersController.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAUwEcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-21T15:52:05.628Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "CustomerRepository.cs",
+              "DocumentMoniker": "C:\\Users\\USER\\Desktop\\MassiveProject\\AdventureWorkApi\\AdventureWorkApi\\Repositories\\Implementations\\CustomerRepository.cs",
+              "RelativeDocumentMoniker": "AdventureWorkApi\\Repositories\\Implementations\\CustomerRepository.cs",
+              "ToolTip": "C:\\Users\\USER\\Desktop\\MassiveProject\\AdventureWorkApi\\AdventureWorkApi\\Repositories\\Implementations\\CustomerRepository.cs",
+              "RelativeToolTip": "AdventureWorkApi\\Repositories\\Implementations\\CustomerRepository.cs",
+              "ViewState": "AgIAACsAAAAAAAAAAAAUwEAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-21T15:50:11.447Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "OltpDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\USER\\Desktop\\MassiveProject\\AdventureWorkApi\\AdventureWorkApi\\Data\\OltpDbContext.cs",
+              "RelativeDocumentMoniker": "AdventureWorkApi\\Data\\OltpDbContext.cs",
+              "ToolTip": "C:\\Users\\USER\\Desktop\\MassiveProject\\AdventureWorkApi\\AdventureWorkApi\\Data\\OltpDbContext.cs",
+              "RelativeToolTip": "AdventureWorkApi\\Data\\OltpDbContext.cs",
+              "ViewState": "AgIAAFcAAAAAAAAAAAAIwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-21T15:55:45.478Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "DwDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\USER\\Desktop\\MassiveProject\\AdventureWorkApi\\AdventureWorkApi\\Data\\DwDbContext.cs",
+              "RelativeDocumentMoniker": "AdventureWorkApi\\Data\\DwDbContext.cs",
+              "ToolTip": "C:\\Users\\USER\\Desktop\\MassiveProject\\AdventureWorkApi\\AdventureWorkApi\\Data\\DwDbContext.cs",
+              "RelativeToolTip": "AdventureWorkApi\\Data\\DwDbContext.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAgwAcAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-21T15:55:37.054Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "ProductsController.cs",
+              "DocumentMoniker": "C:\\Users\\USER\\Desktop\\MassiveProject\\AdventureWorkApi\\AdventureWorkApi\\Controllers\\ProductsController.cs",
+              "RelativeDocumentMoniker": "AdventureWorkApi\\Controllers\\ProductsController.cs",
+              "ToolTip": "C:\\Users\\USER\\Desktop\\MassiveProject\\AdventureWorkApi\\AdventureWorkApi\\Controllers\\ProductsController.cs",
+              "RelativeToolTip": "AdventureWorkApi\\Controllers\\ProductsController.cs",
+              "ViewState": "AgIAAHQAAAAAAAAAAAAUwIMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-21T15:51:15.74Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "PagedResult.cs",
+              "DocumentMoniker": "C:\\Users\\USER\\Desktop\\MassiveProject\\AdventureWorkApi\\AdventureWorkApi\\DTOs\\PagedResult.cs",
+              "RelativeDocumentMoniker": "AdventureWorkApi\\DTOs\\PagedResult.cs",
+              "ToolTip": "C:\\Users\\USER\\Desktop\\MassiveProject\\AdventureWorkApi\\AdventureWorkApi\\DTOs\\PagedResult.cs",
+              "RelativeToolTip": "AdventureWorkApi\\DTOs\\PagedResult.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-22T01:30:58.015Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "WeatherForecastController.cs",
+              "DocumentMoniker": "C:\\Users\\USER\\Desktop\\MassiveProject\\AdventureWorkApi\\AdventureWorkApi\\Controllers\\WeatherForecastController.cs",
+              "RelativeDocumentMoniker": "AdventureWorkApi\\Controllers\\WeatherForecastController.cs",
+              "ToolTip": "C:\\Users\\USER\\Desktop\\MassiveProject\\AdventureWorkApi\\AdventureWorkApi\\Controllers\\WeatherForecastController.cs",
+              "RelativeToolTip": "AdventureWorkApi\\Controllers\\WeatherForecastController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-21T15:54:30.862Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "RegisterDto.cs",
+              "DocumentMoniker": "C:\\Users\\USER\\Desktop\\MassiveProject\\AdventureWorkApi\\AdventureWorkApi\\DTOs\\Auth\\RegisterDto.cs",
+              "RelativeDocumentMoniker": "AdventureWorkApi\\DTOs\\Auth\\RegisterDto.cs",
+              "ToolTip": "C:\\Users\\USER\\Desktop\\MassiveProject\\AdventureWorkApi\\AdventureWorkApi\\DTOs\\Auth\\RegisterDto.cs",
+              "RelativeToolTip": "AdventureWorkApi\\DTOs\\Auth\\RegisterDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-21T15:42:39.054Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "AuthService.cs",
+              "DocumentMoniker": "C:\\Users\\USER\\Desktop\\MassiveProject\\AdventureWorkApi\\AdventureWorkApi\\Services\\AuthService.cs",
+              "RelativeDocumentMoniker": "AdventureWorkApi\\Services\\AuthService.cs",
+              "ToolTip": "C:\\Users\\USER\\Desktop\\MassiveProject\\AdventureWorkApi\\AdventureWorkApi\\Services\\AuthService.cs",
+              "RelativeToolTip": "AdventureWorkApi\\Services\\AuthService.cs",
+              "ViewState": "AgIAABEAAAAAAAAAAAAkwCIAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-21T15:50:50.982Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "AuthController.cs",
+              "DocumentMoniker": "C:\\Users\\USER\\Desktop\\MassiveProject\\AdventureWorkApi\\AdventureWorkApi\\Controllers\\AuthController.cs",
+              "RelativeDocumentMoniker": "AdventureWorkApi\\Controllers\\AuthController.cs",
+              "ToolTip": "C:\\Users\\USER\\Desktop\\MassiveProject\\AdventureWorkApi\\AdventureWorkApi\\Controllers\\AuthController.cs",
+              "RelativeToolTip": "AdventureWorkApi\\Controllers\\AuthController.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAswCQAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-21T15:50:59.135Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "OrdersController.cs",
+              "DocumentMoniker": "C:\\Users\\USER\\Desktop\\MassiveProject\\AdventureWorkApi\\AdventureWorkApi\\Controllers\\OrdersController.cs",
+              "RelativeDocumentMoniker": "AdventureWorkApi\\Controllers\\OrdersController.cs",
+              "ToolTip": "C:\\Users\\USER\\Desktop\\MassiveProject\\AdventureWorkApi\\AdventureWorkApi\\Controllers\\OrdersController.cs",
+              "RelativeToolTip": "AdventureWorkApi\\Controllers\\OrdersController.cs",
+              "ViewState": "AgIAAKYAAAAAAAAAAEBVwKoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-21T15:51:56.133Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "CategoryRepository.cs",
+              "DocumentMoniker": "C:\\Users\\USER\\Desktop\\MassiveProject\\AdventureWorkApi\\AdventureWorkApi\\Repositories\\Implementations\\CategoryRepository.cs",
+              "RelativeDocumentMoniker": "AdventureWorkApi\\Repositories\\Implementations\\CategoryRepository.cs",
+              "ToolTip": "C:\\Users\\USER\\Desktop\\MassiveProject\\AdventureWorkApi\\AdventureWorkApi\\Repositories\\Implementations\\CategoryRepository.cs",
+              "RelativeToolTip": "AdventureWorkApi\\Repositories\\Implementations\\CategoryRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAGAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-21T15:49:56.716Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "AnalyticsRepository.cs",
+              "DocumentMoniker": "C:\\Users\\USER\\Desktop\\MassiveProject\\AdventureWorkApi\\AdventureWorkApi\\Repositories\\Implementations\\AnalyticsRepository.cs",
+              "RelativeDocumentMoniker": "AdventureWorkApi\\Repositories\\Implementations\\AnalyticsRepository.cs",
+              "ToolTip": "C:\\Users\\USER\\Desktop\\MassiveProject\\AdventureWorkApi\\AdventureWorkApi\\Repositories\\Implementations\\AnalyticsRepository.cs",
+              "RelativeToolTip": "AdventureWorkApi\\Repositories\\Implementations\\AnalyticsRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAGgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-21T15:50:27.645Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "UnitOfWork.cs",
+              "DocumentMoniker": "C:\\Users\\USER\\Desktop\\MassiveProject\\AdventureWorkApi\\AdventureWorkApi\\Repositories\\Implementations\\UnitOfWork.cs",
+              "RelativeDocumentMoniker": "AdventureWorkApi\\Repositories\\Implementations\\UnitOfWork.cs",
+              "ToolTip": "C:\\Users\\USER\\Desktop\\MassiveProject\\AdventureWorkApi\\AdventureWorkApi\\Repositories\\Implementations\\UnitOfWork.cs",
+              "RelativeToolTip": "AdventureWorkApi\\Repositories\\Implementations\\UnitOfWork.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-21T15:50:34.713Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "AuthRepository.cs",
+              "DocumentMoniker": "C:\\Users\\USER\\Desktop\\MassiveProject\\AdventureWorkApi\\AdventureWorkApi\\Repositories\\Implementations\\AuthRepository.cs",
+              "RelativeDocumentMoniker": "AdventureWorkApi\\Repositories\\Implementations\\AuthRepository.cs",
+              "ToolTip": "C:\\Users\\USER\\Desktop\\MassiveProject\\AdventureWorkApi\\AdventureWorkApi\\Repositories\\Implementations\\AuthRepository.cs",
+              "RelativeToolTip": "AdventureWorkApi\\Repositories\\Implementations\\AuthRepository.cs",
+              "ViewState": "AgIAAKcAAAAAAAAAAABRwKoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-21T15:45:02.804Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "AnalyticsController.cs",
+              "DocumentMoniker": "C:\\Users\\USER\\Desktop\\MassiveProject\\AdventureWorkApi\\AdventureWorkApi\\Controllers\\AnalyticsController.cs",
+              "RelativeDocumentMoniker": "AdventureWorkApi\\Controllers\\AnalyticsController.cs",
+              "ToolTip": "C:\\Users\\USER\\Desktop\\MassiveProject\\AdventureWorkApi\\AdventureWorkApi\\Controllers\\AnalyticsController.cs",
+              "RelativeToolTip": "AdventureWorkApi\\Controllers\\AnalyticsController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-21T15:52:16.802Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\USER\\Desktop\\MassiveProject\\AdventureWorkApi\\AdventureWorkApi\\Program.cs",
+              "RelativeDocumentMoniker": "AdventureWorkApi\\Program.cs",
+              "ToolTip": "C:\\Users\\USER\\Desktop\\MassiveProject\\AdventureWorkApi\\AdventureWorkApi\\Program.cs",
+              "RelativeToolTip": "AdventureWorkApi\\Program.cs",
+              "ViewState": "AgIAAHAAAAAAAAAAAAAiwCoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-21T05:16:46.954Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "LoginDto.cs",
+              "DocumentMoniker": "C:\\Users\\USER\\Desktop\\MassiveProject\\AdventureWorkApi\\AdventureWorkApi\\DTOs\\Auth\\LoginDto.cs",
+              "RelativeDocumentMoniker": "AdventureWorkApi\\DTOs\\Auth\\LoginDto.cs",
+              "ToolTip": "C:\\Users\\USER\\Desktop\\MassiveProject\\AdventureWorkApi\\AdventureWorkApi\\DTOs\\Auth\\LoginDto.cs",
+              "RelativeToolTip": "AdventureWorkApi\\DTOs\\Auth\\LoginDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-21T15:42:44.084Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "AuthResponseDto.cs",
+              "DocumentMoniker": "C:\\Users\\USER\\Desktop\\MassiveProject\\AdventureWorkApi\\AdventureWorkApi\\DTOs\\Auth\\AuthResponseDto.cs",
+              "RelativeDocumentMoniker": "AdventureWorkApi\\DTOs\\Auth\\AuthResponseDto.cs",
+              "ToolTip": "C:\\Users\\USER\\Desktop\\MassiveProject\\AdventureWorkApi\\AdventureWorkApi\\DTOs\\Auth\\AuthResponseDto.cs",
+              "RelativeToolTip": "AdventureWorkApi\\DTOs\\Auth\\AuthResponseDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-21T15:42:51.002Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "ProductDto.cs",
+              "DocumentMoniker": "C:\\Users\\USER\\Desktop\\MassiveProject\\AdventureWorkApi\\AdventureWorkApi\\DTOs\\Products\\ProductDto.cs",
+              "RelativeDocumentMoniker": "AdventureWorkApi\\DTOs\\Products\\ProductDto.cs",
+              "ToolTip": "C:\\Users\\USER\\Desktop\\MassiveProject\\AdventureWorkApi\\AdventureWorkApi\\DTOs\\Products\\ProductDto.cs",
+              "RelativeToolTip": "AdventureWorkApi\\DTOs\\Products\\ProductDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-21T15:42:58.504Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "ProductCreateDto.cs",
+              "DocumentMoniker": "C:\\Users\\USER\\Desktop\\MassiveProject\\AdventureWorkApi\\AdventureWorkApi\\DTOs\\Products\\ProductCreateDto.cs",
+              "RelativeDocumentMoniker": "AdventureWorkApi\\DTOs\\Products\\ProductCreateDto.cs",
+              "ToolTip": "C:\\Users\\USER\\Desktop\\MassiveProject\\AdventureWorkApi\\AdventureWorkApi\\DTOs\\Products\\ProductCreateDto.cs",
+              "RelativeToolTip": "AdventureWorkApi\\DTOs\\Products\\ProductCreateDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-21T15:43:05.246Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "ProductUpdateDto.cs",
+              "DocumentMoniker": "C:\\Users\\USER\\Desktop\\MassiveProject\\AdventureWorkApi\\AdventureWorkApi\\DTOs\\Products\\ProductUpdateDto.cs",
+              "RelativeDocumentMoniker": "AdventureWorkApi\\DTOs\\Products\\ProductUpdateDto.cs",
+              "ToolTip": "C:\\Users\\USER\\Desktop\\MassiveProject\\AdventureWorkApi\\AdventureWorkApi\\DTOs\\Products\\ProductUpdateDto.cs",
+              "RelativeToolTip": "AdventureWorkApi\\DTOs\\Products\\ProductUpdateDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-21T15:43:12.49Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "OrderDto.cs",
+              "DocumentMoniker": "C:\\Users\\USER\\Desktop\\MassiveProject\\AdventureWorkApi\\AdventureWorkApi\\DTOs\\Orders\\OrderDto.cs",
+              "RelativeDocumentMoniker": "AdventureWorkApi\\DTOs\\Orders\\OrderDto.cs",
+              "ToolTip": "C:\\Users\\USER\\Desktop\\MassiveProject\\AdventureWorkApi\\AdventureWorkApi\\DTOs\\Orders\\OrderDto.cs",
+              "RelativeToolTip": "AdventureWorkApi\\DTOs\\Orders\\OrderDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-21T15:43:31.904Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "IUnitOfWork.cs",
+              "DocumentMoniker": "C:\\Users\\USER\\Desktop\\MassiveProject\\AdventureWorkApi\\AdventureWorkApi\\Repositories\\Interfaces\\IUnitOfWork.cs",
+              "RelativeDocumentMoniker": "AdventureWorkApi\\Repositories\\Interfaces\\IUnitOfWork.cs",
+              "ToolTip": "C:\\Users\\USER\\Desktop\\MassiveProject\\AdventureWorkApi\\AdventureWorkApi\\Repositories\\Interfaces\\IUnitOfWork.cs",
+              "RelativeToolTip": "AdventureWorkApi\\Repositories\\Interfaces\\IUnitOfWork.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-21T15:44:47.564Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "IAnalyticsRepository.cs",
+              "DocumentMoniker": "C:\\Users\\USER\\Desktop\\MassiveProject\\AdventureWorkApi\\AdventureWorkApi\\Repositories\\Interfaces\\IAnalyticsRepository.cs",
+              "RelativeDocumentMoniker": "AdventureWorkApi\\Repositories\\Interfaces\\IAnalyticsRepository.cs",
+              "ToolTip": "C:\\Users\\USER\\Desktop\\MassiveProject\\AdventureWorkApi\\AdventureWorkApi\\Repositories\\Interfaces\\IAnalyticsRepository.cs",
+              "RelativeToolTip": "AdventureWorkApi\\Repositories\\Interfaces\\IAnalyticsRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-21T15:44:39.398Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "ICustomerRepository.cs",
+              "DocumentMoniker": "C:\\Users\\USER\\Desktop\\MassiveProject\\AdventureWorkApi\\AdventureWorkApi\\Repositories\\Interfaces\\ICustomerRepository.cs",
+              "RelativeDocumentMoniker": "AdventureWorkApi\\Repositories\\Interfaces\\ICustomerRepository.cs",
+              "ToolTip": "C:\\Users\\USER\\Desktop\\MassiveProject\\AdventureWorkApi\\AdventureWorkApi\\Repositories\\Interfaces\\ICustomerRepository.cs",
+              "RelativeToolTip": "AdventureWorkApi\\Repositories\\Interfaces\\ICustomerRepository.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAIBXwAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-21T15:44:31.609Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "IOrderRepository.cs",
+              "DocumentMoniker": "C:\\Users\\USER\\Desktop\\MassiveProject\\AdventureWorkApi\\AdventureWorkApi\\Repositories\\Interfaces\\IOrderRepository.cs",
+              "RelativeDocumentMoniker": "AdventureWorkApi\\Repositories\\Interfaces\\IOrderRepository.cs",
+              "ToolTip": "C:\\Users\\USER\\Desktop\\MassiveProject\\AdventureWorkApi\\AdventureWorkApi\\Repositories\\Interfaces\\IOrderRepository.cs",
+              "RelativeToolTip": "AdventureWorkApi\\Repositories\\Interfaces\\IOrderRepository.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAIBXwAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-21T15:44:26.351Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "IAuthRepository.cs",
+              "DocumentMoniker": "C:\\Users\\USER\\Desktop\\MassiveProject\\AdventureWorkApi\\AdventureWorkApi\\Repositories\\Interfaces\\IAuthRepository.cs",
+              "RelativeDocumentMoniker": "AdventureWorkApi\\Repositories\\Interfaces\\IAuthRepository.cs",
+              "ToolTip": "C:\\Users\\USER\\Desktop\\MassiveProject\\AdventureWorkApi\\AdventureWorkApi\\Repositories\\Interfaces\\IAuthRepository.cs",
+              "RelativeToolTip": "AdventureWorkApi\\Repositories\\Interfaces\\IAuthRepository.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAABfwA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-21T15:44:04.301Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "AnalyticsDtos.cs",
+              "DocumentMoniker": "C:\\Users\\USER\\Desktop\\MassiveProject\\AdventureWorkApi\\AdventureWorkApi\\DTOs\\Analytics\\AnalyticsDtos.cs",
+              "RelativeDocumentMoniker": "AdventureWorkApi\\DTOs\\Analytics\\AnalyticsDtos.cs",
+              "ToolTip": "C:\\Users\\USER\\Desktop\\MassiveProject\\AdventureWorkApi\\AdventureWorkApi\\DTOs\\Analytics\\AnalyticsDtos.cs",
+              "RelativeToolTip": "AdventureWorkApi\\DTOs\\Analytics\\AnalyticsDtos.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-21T15:43:54.408Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "CustomerDto.cs",
+              "DocumentMoniker": "C:\\Users\\USER\\Desktop\\MassiveProject\\AdventureWorkApi\\AdventureWorkApi\\DTOs\\Customers\\CustomerDto.cs",
+              "RelativeDocumentMoniker": "AdventureWorkApi\\DTOs\\Customers\\CustomerDto.cs",
+              "ToolTip": "C:\\Users\\USER\\Desktop\\MassiveProject\\AdventureWorkApi\\AdventureWorkApi\\DTOs\\Customers\\CustomerDto.cs",
+              "RelativeToolTip": "AdventureWorkApi\\DTOs\\Customers\\CustomerDto.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAIBXwAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-21T15:43:45.618Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "OrderCreateDto.cs",
+              "DocumentMoniker": "C:\\Users\\USER\\Desktop\\MassiveProject\\AdventureWorkApi\\AdventureWorkApi\\DTOs\\Orders\\OrderCreateDto.cs",
+              "RelativeDocumentMoniker": "AdventureWorkApi\\DTOs\\Orders\\OrderCreateDto.cs",
+              "ToolTip": "C:\\Users\\USER\\Desktop\\MassiveProject\\AdventureWorkApi\\AdventureWorkApi\\DTOs\\Orders\\OrderCreateDto.cs",
+              "RelativeToolTip": "AdventureWorkApi\\DTOs\\Orders\\OrderCreateDto.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAABQwBAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-21T15:43:39.231Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "CategoryCreateDto.cs",
+              "DocumentMoniker": "C:\\Users\\USER\\Desktop\\MassiveProject\\AdventureWorkApi\\AdventureWorkApi\\DTOs\\Categories\\CategoryCreateDto.cs",
+              "RelativeDocumentMoniker": "AdventureWorkApi\\DTOs\\Categories\\CategoryCreateDto.cs",
+              "ToolTip": "C:\\Users\\USER\\Desktop\\MassiveProject\\AdventureWorkApi\\AdventureWorkApi\\DTOs\\Categories\\CategoryCreateDto.cs",
+              "RelativeToolTip": "AdventureWorkApi\\DTOs\\Categories\\CategoryCreateDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-21T15:43:24.036Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "CategoryDto.cs",
+              "DocumentMoniker": "C:\\Users\\USER\\Desktop\\MassiveProject\\AdventureWorkApi\\AdventureWorkApi\\DTOs\\Categories\\CategoryDto.cs",
+              "RelativeDocumentMoniker": "AdventureWorkApi\\DTOs\\Categories\\CategoryDto.cs",
+              "ToolTip": "C:\\Users\\USER\\Desktop\\MassiveProject\\AdventureWorkApi\\AdventureWorkApi\\DTOs\\Categories\\CategoryDto.cs",
+              "RelativeToolTip": "AdventureWorkApi\\DTOs\\Categories\\CategoryDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-21T15:43:18.502Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\USER\\Desktop\\MassiveProject\\AdventureWorkApi\\AdventureWorkApi\\appsettings.json",
+              "RelativeDocumentMoniker": "AdventureWorkApi\\appsettings.json",
+              "ToolTip": "C:\\Users\\USER\\Desktop\\MassiveProject\\AdventureWorkApi\\AdventureWorkApi\\appsettings.json",
+              "RelativeToolTip": "AdventureWorkApi\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-02-21T05:00:55.839Z"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{56df62a4-05a3-4e5b-aa1a-99371ccfb997}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

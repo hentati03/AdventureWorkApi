@@ -1,0 +1,51 @@
+﻿using AdventureWorkApi.Data;
+using Microsoft.EntityFrameworkCore;
+using Microsoft.Extensions.DependencyInjection; // Add this using directive
+using Microsoft.OpenApi.Models; // Optional, for SwaggerGen types
+
+namespace AdventureWorkApi
+{
+    public class Program
+    {
+        public static void Main(string[] args)
+        {
+            var builder = WebApplication.CreateBuilder(args);
+
+            // OLTP Context — for CRUD operations
+            builder.Services.AddDbContext<OltpDbContext>(options =>
+                options.UseSqlServer(
+                    builder.Configuration.GetConnectionString("OltpConnection")
+                ));
+
+            // DW Context — for analytics (read-only)
+            builder.Services.AddDbContext<DwDbContext>(options =>
+                options.UseSqlServer(
+                    builder.Configuration.GetConnectionString("DwConnection")
+                ).UseQueryTrackingBehavior(QueryTrackingBehavior.NoTracking) // read-only optimization
+            );
+
+            // Add services to the container.
+
+            builder.Services.AddControllers();
+            builder.Services.AddEndpointsApiExplorer();
+            builder.Services.AddSwaggerGen();
+
+            var app = builder.Build();
+
+            // Configure the HTTP request pipeline.
+            if (app.Environment.IsDevelopment())
+            {
+                app.UseSwagger();
+                app.UseSwaggerUI();
+            }
+
+            app.UseHttpsRedirection();
+
+            app.UseAuthorization();
+
+            app.MapControllers();
+
+            app.Run();
+        }
+    }
+}

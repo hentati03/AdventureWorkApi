@@ -1,0 +1,9 @@
+﻿using AdventureWorkApi.Models.Oltp;
+
+namespace AdventureWorkApi.Repositories.Interfaces;
+
+public interface ICustomerRepository
+{
+    Task<IEnumerable<Customer>> GetAllAsync();
+    Task<Customer?> GetByIdAsync(int id);
+}

@@ -1,0 +1,6 @@
+@AdventureWorkApi_HostAddress = http://localhost:5054
+
+GET {{AdventureWorkApi_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
